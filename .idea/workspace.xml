@@ -4,7 +4,165 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="89c0caf0-0095-4059-98c0-3df9f4cadc13" name="Changes" comment="chatbot implementation" />
+    <list default="true" id="89c0caf0-0095-4059-98c0-3df9f4cadc13" name="Changes" comment="first commit">
+      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HELP.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/auth/AuthenticationController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/auth/AuthenticationRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/auth/AuthenticationResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/auth/AuthenticationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/auth/RegisterRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/config/ApplicationConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/config/JwtAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/config/JwtService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/config/LogoutService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/config/SecurityConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/config/WebSocketConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/controller/EventController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/controller/FeedbackController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/controller/LoyaltyBadgeController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/controller/ReservationController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/controller/StatisticsController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/Event.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/EventConflict.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/Feedback.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/GroupReservation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/LoyaltyBadge.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/Reservation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/Token.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/Waitlist.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/enums/EventCategory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/enums/ReservationStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/enums/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/enums/TokenType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/entity/enums/WaitlistStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/EventConflictRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/EventRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/FeedBackRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/GroupReservationRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/LoyaltyBadgeRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/ReservationRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/TokenRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/dao/repository/WaitlistRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/pfeApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/EmailService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/EventService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/FeedbackService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/ImageStorageService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/LoyaltyBadgeService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/ReservationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/StatisticsService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/tn/esprit/tic/event/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/tn/esprit/tic/event/PortailApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/AuthenticationController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/AuthenticationRequest$AuthenticationRequestBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/AuthenticationRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/AuthenticationResponse$AuthenticationResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/AuthenticationResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/AuthenticationService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/RegisterRequest$RegisterRequestBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/auth/RegisterRequest.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/config/ApplicationConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/config/CorsConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/config/JwtAuthenticationFilter.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/config/JwtService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/config/LogoutService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/config/SecurityConfiguration.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/config/WebSocketConfig.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/controller/ChatBotController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/controller/ClientFileController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/controller/ClientFileStatisticsController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/controller/CustomerController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/controller/CustomerSpecificStatisticsController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/controller/LogHistoryController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/controller/UserController.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/ClientFile$ClientFileBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/ClientFile.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Contract$ContractBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Contract.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/ContractService$ContractServiceBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/ContractService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Customer$CustomerBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Customer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Entreprise$EntrepriseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Entreprise.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/ListeLA$ListeLABuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/ListeLA.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/LogHistory$LogHistoryBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/LogHistory.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Offer$OfferBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Offer.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Service$ServiceBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Service.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Token$TokenBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/Token.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/User$UserBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/User.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/enums/ContractStatus.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/enums/Role.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/enums/StatusType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/entity/enums/TokenType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/ClientFileRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/ContractRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/ContractServiceRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/CustomerRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/EntrepriseRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/ListeLARepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/LogHistoryRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/OfferRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/ServiceRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/TokenRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dao/repository/UserRepository.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ClientFileStatisticsResponse$ClientFileStatisticsResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ClientFileStatisticsResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ContractDurationAnalysis.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ContractResponse$ContractResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ContractResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ContractServiceResponse$ContractServiceResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ContractServiceResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ContractStatusDistribution.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ContractTypeDistribution.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/CustomerResponse$CustomerResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/CustomerResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/CustomerStatisticsResponse$CustomerStatisticsResponseBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/CustomerStatisticsResponse.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/DurationAnalysis.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/LogHistoryDto$LogHistoryDtoBuilder.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/LogHistoryDto.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/MonthlyActivationTrend.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/MonthlyActivity.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/PaymentTrend.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ServiceStatusDistribution.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ServiceTypeDistribution.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/ServiceUsageDistribution.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/StatusDistribution.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/dto/SubventionAmountAnalysis.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/pfeApplication.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/ChatBotService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/ClientFileService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/ClientFileStatisticsService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/CustomerService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/CustomerSpecificStatisticsService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/EmailService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/ImageStorageService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/LogHistoryService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/example/pfe/service/UserService.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,7 +178,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="RESET_MODE" value="KEEP" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -29,12 +187,12 @@
     &quot;assignee&quot;: &quot;thea001&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/thea001/PFE-JIHEN.git&quot;,
-    &quot;accountId&quot;: &quot;fd54d81b-2363-42e5-8cdc-9eeaff800e80&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Yassine12DE/Bouabdallah-Yassine-Lot1-Backend.git",
+    "accountId": "fd54d81b-2363-42e5-8cdc-9eeaff800e80"
   }
-}</component>
+}]]></component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
@@ -56,25 +214,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;Application.SpringApp.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/ya mousahil/Desktop/angular freelance/NJOUMA-PFE/MatchDayManager&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.5804598&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.SpringApp.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/ya mousahil/Desktop/angular freelance/NJOUMA-PFE/MatchDayManager",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.5804598",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="SpringApp" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="tn.esprit.tic.event.pfeApplication" />
@@ -197,7 +354,15 @@
       <option name="project" value="LOCAL" />
       <updated>1746010262269</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1755718615466</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1755718615466</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -225,6 +390,7 @@
     <MESSAGE value="archive status edits + company entity implementation" />
     <MESSAGE value="implmenting profile edit with profile image" />
     <MESSAGE value="chatbot implementation" />
-    <option name="LAST_COMMIT_MESSAGE" value="chatbot implementation" />
+    <MESSAGE value="first commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="first commit" />
   </component>
 </project>
