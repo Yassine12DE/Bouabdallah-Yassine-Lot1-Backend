@@ -43,6 +43,10 @@ public class ReservationService {
         return reservationRepository.findById(id);
     }
 
+    public Optional<Reservation> getReservationByUserIdAndEventId(Integer userId,Long eventId) {
+        return reservationRepository.findByUserIdAndEventId(userId,eventId);
+    }
+
     public List<Reservation> getReservationsByUserId(Long userId) {
         return reservationRepository.findByUserId(userId);
     }
@@ -71,7 +75,8 @@ public class ReservationService {
             if (availableSeats >= numberOfSeats) {
                 reservation.setStatus(ReservationStatus.CONFIRMED);
                 Reservation savedReservation = reservationRepository.save(reservation);
-
+                event.setAvailableSeats(event.getAvailableSeats()-numberOfSeats);
+                eventService.updateEvent(eventId,event);
                 // Update loyalty points
                 loyaltyBadgeService.addPoints(Long.valueOf(userId), numberOfSeats * 10);
 
@@ -120,7 +125,7 @@ public class ReservationService {
         return null;
     }
 
-    public void cancelReservation(Long id) {
+    public void cancelReservation(Long id) throws Exception {
         Optional<Reservation> optionalReservation = reservationRepository.findById(id);
         if (optionalReservation.isPresent()) {
             Reservation reservation = optionalReservation.get();
@@ -153,7 +158,7 @@ public class ReservationService {
         waitlistRepository.save(waitlist);
     }
 
-    private void processWaitlist(Event event) {
+    private void processWaitlist(Event event) throws Exception {
         List<Waitlist> waitlistEntries = waitlistRepository.findByEventIdOrderByPositionAsc(event.getId());
         int availableSeats = eventService.getAvailableSeats(event.getId());
 

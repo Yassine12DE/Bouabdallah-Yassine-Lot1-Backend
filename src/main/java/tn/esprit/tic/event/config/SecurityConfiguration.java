@@ -32,7 +32,7 @@ public class SecurityConfiguration {
                 .csrf()
                 .disable()
                 .authorizeHttpRequests()
-                .requestMatchers("/pfe/**")
+                .requestMatchers("/event/**")
                 .permitAll()
                 .anyRequest()
                 .authenticated()

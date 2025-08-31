@@ -25,7 +25,7 @@ public class LoyaltyBadgeController {
     @PostMapping("/{userId}/add-points")
     public ResponseEntity<LoyaltyBadge> addPoints(
             @PathVariable Long userId,
-            @RequestParam int points) {
+            @RequestParam int points) throws Exception {
         LoyaltyBadge badge = loyaltyBadgeService.addPoints(userId, points);
         if (badge != null) {
             return ResponseEntity.ok(badge);

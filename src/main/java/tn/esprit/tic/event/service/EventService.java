@@ -5,9 +5,12 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import tn.esprit.tic.event.dao.entity.Event;
 import tn.esprit.tic.event.dao.entity.EventConflict;
+import tn.esprit.tic.event.dao.entity.Reservation;
 import tn.esprit.tic.event.dao.entity.enums.EventCategory;
+import tn.esprit.tic.event.dao.entity.enums.ReservationStatus;
 import tn.esprit.tic.event.dao.repository.EventConflictRepository;
 import tn.esprit.tic.event.dao.repository.EventRepository;
+import tn.esprit.tic.event.dao.repository.ReservationRepository;
 
 import java.time.LocalDateTime;
 import java.util.List;
@@ -23,7 +26,7 @@ public class EventService {
     private EventConflictRepository eventConflictRepository;
 
     @Autowired
-    private ReservationService reservationService;
+    private ReservationRepository reservationRepository;
 
     public List<Event> getAllEvents() {
         return eventRepository.findAll();
@@ -35,8 +38,10 @@ public class EventService {
 
     public Event createEvent(Event event) {
         // Check for conflicts before saving
-        checkForConflicts(event);
-        return eventRepository.save(event);
+
+         Event savedEvent =  eventRepository.save(event);
+        checkForConflicts(savedEvent);
+        return savedEvent;
     }
 
     public Event updateEvent(Long id, Event eventDetails) {
@@ -80,10 +85,15 @@ public class EventService {
         Optional<Event> optionalEvent = eventRepository.findById(eventId);
         if (optionalEvent.isPresent()) {
             Event event = optionalEvent.get();
-            int reservedSeats = reservationService.getReservedSeatsCount(eventId);
+            int reservedSeats = getReservedSeatsCount(eventId);
             return event.getCapacity() - reservedSeats;
         }
         return 0;
+    }
+
+    public int getReservedSeatsCount(Long eventId) {
+        List<Reservation> confirmedReservations = reservationRepository.findByEventIdAndStatus(eventId, ReservationStatus.CONFIRMED);
+        return confirmedReservations.stream().mapToInt(Reservation::getNumberOfSeats).sum();
     }
 
     private void checkForConflicts(Event event) {
@@ -109,5 +119,9 @@ public class EventService {
 
     public List<EventConflict> getEventConflicts(Long eventId) {
         return eventConflictRepository.findByEventId(eventId);
+    }
+
+    public List<EventConflict> getEventAllConflicts() {
+        return eventConflictRepository.findAll();
     }
 }

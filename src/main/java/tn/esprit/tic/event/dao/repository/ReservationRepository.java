@@ -12,4 +12,6 @@ public interface ReservationRepository extends JpaRepository<Reservation,Long> {
     List<Reservation> findByEventId(Long eventId);
     List<Reservation> findByEventIdAndStatus(Long eventId, ReservationStatus status);
     Optional<Reservation> findByUserIdAndEventId(Integer userId, Long eventId);
+
+    List<Reservation> findByStatus(ReservationStatus reservationStatus);
 }

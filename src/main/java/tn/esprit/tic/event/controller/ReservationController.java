@@ -30,6 +30,13 @@ public class ReservationController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
+    @GetMapping("/userAndEvent/{userId}/{eventId}")
+    public ResponseEntity<Reservation> getReservationByUserIdAndEventId(@PathVariable("userId") Integer userId, @PathVariable("eventId")Long eventId) {
+        Optional<Reservation> reservation = reservationService.getReservationByUserIdAndEventId(userId,eventId);
+        return reservation.map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
+    }
+
     @GetMapping("/user/{userId}")
     public ResponseEntity<List<Reservation>> getReservationsByUserId(@PathVariable Long userId) {
         List<Reservation> reservations = reservationService.getReservationsByUserId(userId);
@@ -81,7 +88,7 @@ public class ReservationController {
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<Void> cancelReservation(@PathVariable Long id) {
+    public ResponseEntity<Void> cancelReservation(@PathVariable Long id) throws Exception {
         reservationService.cancelReservation(id);
         return ResponseEntity.noContent().build();
     }

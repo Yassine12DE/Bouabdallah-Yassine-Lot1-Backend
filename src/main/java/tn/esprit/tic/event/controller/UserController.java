@@ -75,7 +75,7 @@ public class UserController {
 
     // method to get a user by email
     @GetMapping("email/{email}")
-    public ResponseEntity<User> getDemandeByemail(@PathVariable("email") String email) {
+    public ResponseEntity<User> getUserByemail(@PathVariable("email") String email) {
         try {
             return new ResponseEntity<>(service.getUserByEmail(email), HttpStatus.OK);
         } catch (Exception e) {

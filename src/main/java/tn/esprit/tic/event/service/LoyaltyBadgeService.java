@@ -3,6 +3,7 @@ package tn.esprit.tic.event.service;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import tn.esprit.tic.event.dao.entity.LoyaltyBadge;
+import tn.esprit.tic.event.dao.entity.User;
 import tn.esprit.tic.event.dao.repository.LoyaltyBadgeRepository;
 
 import java.time.LocalDateTime;
@@ -21,7 +22,7 @@ public class LoyaltyBadgeService {
         return loyaltyBadgeRepository.findByUserId(userId);
     }
 
-    public LoyaltyBadge addPoints(Long userId, int points) {
+    public LoyaltyBadge addPoints(Long userId, int points) throws Exception {
         Optional<LoyaltyBadge> optionalBadge = loyaltyBadgeRepository.findByUserId(userId);
         if (optionalBadge.isPresent()) {
             LoyaltyBadge badge = optionalBadge.get();
@@ -32,8 +33,18 @@ public class LoyaltyBadgeService {
             updateBadgeLevel(badge);
 
             return loyaltyBadgeRepository.save(badge);
+        }else{
+            User user = userService.getUserById(Math.toIntExact(userId));
+            LoyaltyBadge newLoyaltyBadge = LoyaltyBadge.builder()
+                    .badgeLevel("BRONZE")
+                    .user(user)
+                    .points(points)
+                    .lastUpdated(LocalDateTime.now())
+                    .build();
+            updateBadgeLevel(newLoyaltyBadge);
+            return loyaltyBadgeRepository.save(newLoyaltyBadge);
         }
-        return null;
+
     }
 
     public LoyaltyBadge redeemPoints(Long userId, int points) {
@@ -73,7 +84,7 @@ public class LoyaltyBadgeService {
         if (points >= 500) achievements.append("Gold member, ");
         if (points >= 1000) achievements.append("Platinum elite, ");
 
-        if (achievements.length() > 0) {
+        if (!achievements.isEmpty()) {
             achievements.setLength(achievements.length() - 2); // Remove trailing comma
         }
 
